@@ -4,7 +4,7 @@ Outside of work, I'm enjoying the LLM renaissance and bringing a **beginner's mi
 
 ### Quant Finance
 
-- **[ngv-trader](https://github.com/westonplatter/ngv-trader)** -- My personal system for running Hedge Fund like strategies across equities, commodities, and vol markets.
+- **[ngv-trader](https://github.com/westonplatter/ngv-trader)** -- Web app for managing Hedge Fund like strategies trade-entry to trade-exit across equities, commodities, and vol markets.
 - **[ngv_opx](https://github.com/westonplatter/ngv_opx)** -- A fast option pricing engine written in Rust, with bindings for Python and JavaScript. (Alpha)
 - **[ib_insync_options](https://github.com/westonplatter/ib_insync_options)** -- Downloads option chain data from [IBKR](https://www.interactivebrokers.com/) using [ib_async](https://github.com/ib-api-reloaded/ib_async). Supports options on futures.
 - **[ngv_reports_ibkr](https://github.com/westonplatter/ngv_reports_ibkr)** -- Custom reporting from [Interactive Brokers](https://www.interactivebrokers.com/) via the [Flex Query](https://www.interactivebrokers.com/docs/web-api/flex-web-service/client-portal-configuration/create-a-flex-query) API.
